@@ -139,12 +139,12 @@ Here are a couple of things that may increase our feeling of security without in
 the overall quality of software:
 
 - **Focusing solely on unit tests** - Unit tests focus on small pieces of software at a time.
-You still need other levels of the testing pyramid _(acceptance or integration tests)_ to ensure
-that these pieces work together as expected.
+  You still need other levels of the testing pyramid _(acceptance or integration tests)_ to ensure
+  that these pieces work together as expected.
 
 - **Chasing test coverage** - This may lead to meaningless test cases written only to
-increase coverage. What's worse, meaningless tests can sometimes replace meaningful ones
-because "we've already reached our coverage goal".
+  increase coverage. What's worse, meaningless tests can sometimes replace meaningful ones
+  because "we've already reached our coverage goal".
 
 - **Requirements misinterpretation or blind spots** - _A bug is not an error in logic; it is a test that was not written._ Acceptance tests are a must! And when all testing is automated, your QA team can work more proactively.
 
@@ -161,4 +161,4 @@ They are there to help you do your job better and faster.
 But also remember, if any of your tools doesn't help you anymore -
 don't be afraid to throw it away or replace it with a new one (refactor also tests).
 
-What do you think about TDD? Is this methodology returning to favor, or has it been abandoned long ago?  Comment down below!
+What do you think about TDD? Is this methodology returning to favor, or has it been abandoned long ago? Comment down below!

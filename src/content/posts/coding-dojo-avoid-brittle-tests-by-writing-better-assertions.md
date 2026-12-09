@@ -71,7 +71,7 @@ Given all my employees
   { "name": "Max", "age": 17 },
   { "name": "Sepp", "age": 18 },
   { "name": "Nina", "age": 15 },
-  { "name": "Mike", "age": 51 },
+  { "name": "Mike", "age": 51 }
 ]
 ```
 
@@ -80,7 +80,7 @@ The staff management system should return:
 ```json
 [
   { "name": "Sepp", "age": 18 },
-  { "name": "Mike", "age": 51 },
+  { "name": "Mike", "age": 51 }
 ]
 ```
 

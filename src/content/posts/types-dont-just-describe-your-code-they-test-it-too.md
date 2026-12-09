@@ -30,8 +30,8 @@ The same applies to inputs.
 In dynamically typed languages, you might start a function with a cascade of `if` statements:
 
 ```js
-if (!email || typeof email !== "string") throw new Error("Invalid input")
-if (!email.includes("@")) throw new Error("Not an email")
+if (!email || typeof email !== "string") throw new Error("Invalid input");
+if (!email.includes("@")) throw new Error("Not an email");
 ```
 
 In Rust or TypeScript, you don’t need to do that. You can just say:

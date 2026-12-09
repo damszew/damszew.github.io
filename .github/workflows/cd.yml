@@ -12,6 +12,24 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: 📂 setup
+        uses: actions/checkout@v7
+      - name: ❄️ nix
+        uses: cachix/install-nix-action@v32
+      - name: 📦 cachix
+        uses: cachix/cachix-action@v18
+        with:
+          name: devenv
+      - name: 🛠️ devenv
+        run: nix profile install nixpkgs#devenv
+      - name: ✅ pre-commit
+        run: devenv test
+
   build:
     runs-on: ubuntu-latest
     permissions:
@@ -27,7 +45,7 @@ jobs:
 
   deploy:
     if: github.event_name != 'pull_request'
-    needs: build
+    needs: [check, build]
     runs-on: ubuntu-latest
     permissions:
       pages: write
